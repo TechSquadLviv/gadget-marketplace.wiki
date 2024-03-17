@@ -17,3 +17,16 @@
 * Server Hardware: Necessary for hosting the web application, either through physical servers or cloud resources.
 * Development Tools: IDEs such as Visual Studio or equivalent for software development and debugging.
 * Database: A database solution, possibly based on SQL Server or an alternative, will be needed to store product, user, and order data.
+
+## Budget
+| Resource | Amount |
+| --- | --- |
+| Human Resources Costs, salaries for employees | 200 000$ |
+| Employee benefits | 10 000$ |
+| Software Expenses | 5 000$ |
+| Subscription fees for third-party libraries or plugins | 5 000$ |
+| Domain registration, hosting expenses | 20 000$ |
+| Budget for online advertising campaigns | 5 000$ |
+| Contingency fund to cover unforeseen expenses or project delays | 30 000$ |
+| --- | --- |
+| Total budget | 275 000$ |
