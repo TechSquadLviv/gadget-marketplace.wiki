@@ -1,5 +1,3 @@
-Apologies for the oversight. Let's expand upon the existing user stories and introduce more scenarios for each role:
-
 **Buyer:**
 
 1. As a buyer, I want to be able to create an account on the platform to start purchasing gadgets.
