@@ -18,7 +18,7 @@
 * Development Tools: IDEs such as Visual Studio or equivalent for software development and debugging.
 * Database: A database solution, possibly based on SQL Server or an alternative, will be needed to store product, user, and order data.
 
-## Budget
+## c) Budget
 | Resource | Amount |
 | --- | --- |
 | Human Resources Costs, salaries for employees | 200 000$ |
